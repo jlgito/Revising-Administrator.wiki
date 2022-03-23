@@ -11,3 +11,5 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   22   |   ```N'importe``` |   ```N'importe``` |   Windows ou Linux  |
 |   222   |   ```N'importe``` |   ```N'importe``` |   Windows ou Linux  |
 |   5089   |   ```N'importe``` |   ```N'importe``` |   Windows ou Linux  |
+|   161   |   ```N'importe``` |   ```N'importe``` |   Windows ou Linux  |
+|   162   |   ```N'importe``` |   ```N'importe``` |   Windows ou Linux  |
