@@ -3,13 +3,15 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 
 |   Numero du port |   Nom du port | Protocole | 
 |:-:    |:-:    |:-:    
-|   80   |   ```Dual core``` |   ```Dual core ou plus``` |  
-|   443  |   ```16Go``` |   ```32Go ou plus``` |  
-|   50   |   ```Hyper-V``` |   ```Hyper-V,ESXI ou plus``` |   
-|   9465   |   ```N'importe``` |   ```N'importe``` |   
-|   3306   |   ```N'importe``` |   ```N'importe``` |   
-|   22   |   ```N'importe``` |   ```N'importe``` |   
-|   222   |   ```N'importe``` |   ```N'importe``` |   
-|   5089   |   ```N'importe``` |   ```N'importe``` |  
-|   161   |   ```N'importe``` |   ```N'importe``` |  
-|   162   |   ```N'importe``` |   ```N'importe``` |  
+|   80   |   ```HTTP``` |   ```Dual core ou plus``` |  
+|   443  |   ```HTTPS``` |   ```32Go ou plus``` |  
+|   50   |   ```DNS``` |   ```Hyper-V,ESXI ou plus``` |   
+|   9465   |   ```SERVICENAV``` |   ```N'importe``` |   
+|   3306   |   ```MARIADB``` |   ```N'importe``` |   
+|   22   |   ```SSH``` |   ```N'importe``` |   
+|   222   |   ```SSHD ou autre``` |   ```N'importe``` |   
+|   5089   |   ```RDP``` |   ```N'importe``` |  
+|   161   |   ```SNMP``` |   ```N'importe``` |  
+|   162   |   ```SNMP TAPS``` |   ```N'importe``` |  
+|   137   |   ```SNMP TAPS``` |   ```N'importe``` | 
+|   138   |   ```SNMP TAPS``` |   ```N'importe``` | 
