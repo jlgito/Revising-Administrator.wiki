@@ -15,3 +15,9 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   162   |   ```SNMP TAPS``` |   ```UDP``` |  
 |   137   |   ```NETBIOS-NS``` |   ```TCP``` | 
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
+
+
+## PORT A BLOQUER DES QUE POSSIBLE
+
+
+
