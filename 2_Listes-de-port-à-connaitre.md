@@ -2,7 +2,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 
 
 |   Numero du port |   Nom du port | Protocole | 
-|:-:    |:-:    |:-:    |--:    |
+|:-:    |:-:    |:-:    
 |   80   |   ```Dual core``` |   ```Dual core ou plus``` |  
 |   443  |   ```16Go``` |   ```32Go ou plus``` |  
 |   50   |   ```Hyper-V``` |   ```Hyper-V,ESXI ou plus``` |   
