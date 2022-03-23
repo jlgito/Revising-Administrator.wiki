@@ -13,5 +13,5 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   5089   |   ```RDP``` |   ```N'importe``` |  
 |   161   |   ```SNMP``` |   ```N'importe``` |  
 |   162   |   ```SNMP TAPS``` |   ```N'importe``` |  
-|   137   |   ```SNMP TAPS``` |   ```N'importe``` | 
-|   138   |   ```SNMP TAPS``` |   ```N'importe``` | 
+|   137   |   ```NETBIOS-NS``` |   ```N'importe``` | 
+|   138   |   ```NETBIOS-DGM``` |   ```N'importe``` | 
