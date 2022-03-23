@@ -1,5 +1,5 @@
 Voici les ports à connaitre pour pouvoir executer certains scripts lié au firewalls, aws et azure en particulier.
-## 0-PORT PRINCIPALEMENT UTILISE
+## A-PORT PRINCIPALEMENT UTILISE
 
 |   Numero du port |   Nom du port | Protocole | 
 |:-:    |:-:    |:-:    
@@ -17,7 +17,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
 
 
-## 1-PORT A BLOQUER DES QUE POSSIBLE
+## B-PORT A BLOQUER DES QUE POSSIBLE
 
 
 
