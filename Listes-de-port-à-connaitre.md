@@ -1,0 +1,1 @@
+Voici les ports à connaitre pour pouvoir executer certains scripts lié au firewalls, aws et azure en particulier.
