@@ -25,7 +25,9 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   1900   |   ```SSDP``` |   ```UDP``` |
 |   110   |   ```---``` |   ```TCP``` |
 |   995   |   ```---``` |   ```TCP``` |
-
+|   143   |   ```---``` |   ```TCP``` |
+|   993   |   ```---``` |   ```TCP``` |
+|   993   |   ```587``` |   ```TCP``` |
 
 
 *239.255.255.250 pour ssdp*
