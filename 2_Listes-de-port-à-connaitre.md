@@ -28,9 +28,12 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   143   |   ```---``` |   ```TCP``` |
 |   993   |   ```---``` |   ```TCP``` |
 |   587   |   ```---``` |   ```TCP``` |
+|   25   |   ```SMTP/TLS``` |   ```TCP``` |
 
 
 *239.255.255.250 pour ssdp*
+
+
 IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 ## B-PORT A BLOQUER DES QUE POSSIBLE
 
