@@ -33,7 +33,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 
 *239.255.255.250 pour ssdp*
 
-
+En multicast, le protocole IP utilise les adresses de 224.0.0.0 à 239.255.255.255
 IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 ## B-PORT A BLOQUER DES QUE POSSIBLE
 
