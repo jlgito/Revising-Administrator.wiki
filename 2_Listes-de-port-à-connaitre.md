@@ -16,14 +16,14 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   137   |   ```NETBIOS-NS``` |   ```TCP``` | 
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
-|   138   |   ```SSDP``` |   ```TCP``` | 
+|   5353   |   ```MDNS``` |   ```UDP``` | 
 |   1900   |   ```SSDP``` |   ```UDP``` |
 
 
 
 
 *239.255.255.250 pour ssdp*
-
+IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 ## B-PORT A BLOQUER DES QUE POSSIBLE
 
 
