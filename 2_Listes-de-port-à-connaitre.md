@@ -17,7 +17,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
 |   138   |   ```NETBIOS-DGM``` |   ```TCP``` | 
 |   138   |   ```SSDP``` |   ```TCP``` | 
-|   1900   |   ```SSDP``` |   ```TCP``` |
+|   1900   |   ```SSDP``` |   ```UDP``` |
 
 
 
