@@ -9,6 +9,8 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   139   |   ```SMB``` |   ```UDP``` |
 |   389   |   ```LDAP``` |   ```UDP``` |
 |   445   |   ```SMB``` |   ```UDP``` |
+|   88   |   ```Authentification Kerberos``` |   ```UDP``` |
+|   464   |   ```Authentification Kerberos``` |   ```UDP``` |
 |   9465   |   ```SERVICENAV``` |   ```TCP``` |   
 |   3306   |   ```MARIADB``` |   ```TCP``` |   
 |   22   |   ```SSH``` |   ```TCP``` |   
