@@ -6,6 +6,8 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   80   |   ```HTTP``` |   ```TCP``` |  
 |   443  |   ```HTTPS``` |   ```TCP``` |  
 |   53   |   ```DNS``` |   ```UDP``` |   
+|   139   |   ```SMB``` |   ```UDP``` |
+|   445   |   ```SMB``` |   ```UDP``` |
 |   9465   |   ```SERVICENAV``` |   ```TCP``` |   
 |   3306   |   ```MARIADB``` |   ```TCP``` |   
 |   22   |   ```SSH``` |   ```TCP``` |   
