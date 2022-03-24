@@ -1,1 +1,12 @@
-essai principe pare feu 
+## A-INTRODUCTION
+
+## B-PARE-FEU WINDOWS
+
+
+## C-PARE FEU LINUX (Firewalld)
+
+## D-PARE FEU LINUX (UFW)
+
+## E-PARE FEU LINUX (IPTABLES)
+
+
