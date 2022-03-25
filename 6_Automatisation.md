@@ -17,7 +17,7 @@ LINUX -> https://docs.microsoft.com/fr-fr/powershell/scripting/install/installin
 
 L'installation sous windows via le wsl 
 
-Explication generale -> https://docs.microsoft.com/fr-fr/windows/wsl/install
+Explication générale -> https://docs.microsoft.com/fr-fr/windows/wsl/install
 
 Explication bash linux -> https://www.gnu.org/software/bash/
 
@@ -25,6 +25,8 @@ Explication bash linux -> https://www.gnu.org/software/bash/
 
 
 ## C-SHELL WINDOWS
+
+Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/windows-commands
 
 ## D-PLANIFICATION TACHES (WIINDOWS) 
 
