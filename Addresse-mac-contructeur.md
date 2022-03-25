@@ -18,3 +18,5 @@ essai addresse mac constructeur
 |   445   |   ```OPPO``` | 
 |   445   |   ```DELL``` | 
 |   445   |   ```LENOVO``` | 
+|   445   |   ```DELL``` | 
+|   445   |   ```SAGECOM``` | 
