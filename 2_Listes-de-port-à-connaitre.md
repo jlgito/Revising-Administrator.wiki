@@ -88,6 +88,12 @@ sources : https://www.purevpn.com/port-forwarding/counter-strike-global-offensiv
 
 sources : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-de-lol.htm
 
+|   Numero du port MINECRAFT |   Nom du port | Protocole | 
+|:-:    |:-:    |:-:   
+|   25565   |   ```SERVEUR MINECRAFT``` |   ```TCP et UDP``` |  
+
+
+sources : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-de-lol.htm
 
 ## F-TCP
 
