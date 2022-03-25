@@ -70,8 +70,15 @@ IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 |  88   |   ```CSGO-XBOX360``` |   ```TCP``` |
 |  3074   |   ```CSGO-XBOX360``` |   ```UDP``` |
 
-
-
+|   Numero du port LOL |   Nom du port | Protocole | 
+|:-:    |:-:    |:-:   
+|   80   |   ```Connection HTTP``` |   ```TCP``` |  
+|   443   |   ```Connexion HTTPS``` |   ```TCP``` |  
+|   2099   |   ```PVP.net``` |   ```TCP``` |  
+|   5222   |   ```PVP.net``` |   ```TCP``` |  
+|   5223   |   ```PVP.net``` |   ```TCP``` | 
+|   5000 - 5200   |   ```Client du jeu LoL``` |   ```UDP``` | 
+|   8393   |   ```PVP.net/Maestro``` |   ```TCP``` |
 
 
 
