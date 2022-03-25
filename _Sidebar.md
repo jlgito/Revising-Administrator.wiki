@@ -1,1 +1,1 @@
-essai sidebar 
+Pour ceux voulant récupérer le wiki dynamiquement. Merci d'automatiser cette tache via le script se trouvant à cette emplacement.
