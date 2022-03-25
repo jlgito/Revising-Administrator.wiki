@@ -17,3 +17,4 @@ essai addresse mac constructeur
 |   445   |   ```SAMSUNG``` | 
 |   445   |   ```OPPO``` | 
 |   445   |   ```DELL``` | 
+|   445   |   ```LENOVO``` | 
