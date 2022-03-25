@@ -7,7 +7,7 @@
 ## B-SERVEURS RACINES
 |   HOSTNAME |   IP ADDRESSES | OPERATOR | 
 |:-:    |:-:    |:-:    
-|   a.root-servers.net	   |   ```HTTP``` |   ```Verisign, Inc.``` |  
+|   a.root-servers.net	   |   ```198.41.0.4, 2001:503:ba3e::2:30	``` |   ```Verisign, Inc.``` |  
 |   b.root-servers.net	  |   ```HTTPS``` |   ```TCP``` |  
 |   c.root-servers.net	   |   ```DNS``` |   ```UDP``` |   
 |   d.root-servers.net	   |   ```SMB``` |   ```UDP``` |
