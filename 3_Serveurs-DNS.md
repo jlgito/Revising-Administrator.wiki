@@ -5,7 +5,7 @@
 
 
 ## B-SERVEURS RACINES
-|   Numero du port |   Nom du port | Protocole | 
+|   HOSTNAME |   IP ADDRESSES | OPERATOR | 
 |:-:    |:-:    |:-:    
 |   80   |   ```HTTP``` |   ```TCP``` |  
 |   443  |   ```HTTPS``` |   ```TCP``` |  
