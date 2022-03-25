@@ -70,6 +70,8 @@ IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 |  88   |   ```CSGO-XBOX360``` |   ```TCP``` |
 |  3074   |   ```CSGO-XBOX360``` |   ```UDP``` |
 
+
+
 sources : https://www.purevpn.com/port-forwarding/counter-strike-global-offensive
 
 
