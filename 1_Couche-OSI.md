@@ -2,7 +2,7 @@
 ## Présentation
 ## Session 
 ## Transport 
-Concernera les addresses macs
+Concernera les ports
 
 ## Reseau 
 Concernera les addresse ip ( source et destinataire)
