@@ -21,9 +21,13 @@
 |   l.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
 |   m.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
 
-
-
-
-
-
 source  -> https://www.iana.org/domains/root/servers
+
+
+
+## C-DNS PUBLIQUE
+
+
+## D-TYPE D'ENREGISTRMENT DNS
+
+## E-SERVEUR AUTORITAIRE ET NON AUTORITAIRE
