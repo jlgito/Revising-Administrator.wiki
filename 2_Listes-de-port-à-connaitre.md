@@ -85,7 +85,8 @@ sources : https://www.purevpn.com/port-forwarding/counter-strike-global-offensiv
 |   5223   |   ```PVP.net``` |   ```TCP``` | 
 |   5000 - 5200   |   ```Client du jeu LoL``` |   ```UDP``` | 
 |   8393   |   ```PVP.net/Maestro``` |   ```TCP``` |
-source : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-de-lol.htm
+
+sources : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-de-lol.htm
 
 
 ## F-TCP
