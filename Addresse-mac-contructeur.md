@@ -15,4 +15,5 @@ essai addresse mac constructeur
 |   389   |   ```HP-HELMET``` |   
 |   445   |   ```ARUBA``` |  
 |   445   |   ```SAMSUNG``` | 
-|   445   |   `````` | 
+|   445   |   ```OPPO``` | 
+|   445   |   ```DELL``` | 
