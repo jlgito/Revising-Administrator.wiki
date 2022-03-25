@@ -15,8 +15,9 @@ LINUX -> https://docs.microsoft.com/fr-fr/powershell/scripting/install/installin
 
 ## B-SHELL LINUX
 
-
 L'installation sous windows via le wsl 
+Explication generale -> https://docs.microsoft.com/fr-fr/windows/wsl/install
+
 
 
 
