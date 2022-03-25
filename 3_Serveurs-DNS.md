@@ -7,11 +7,23 @@
 ## B-SERVEURS RACINES
 |   HOSTNAME |   IP ADDRESSES | OPERATOR | 
 |:-:    |:-:    |:-:    
-|   80   |   ```HTTP``` |   ```TCP``` |  
-|   443  |   ```HTTPS``` |   ```TCP``` |  
-|   53   |   ```DNS``` |   ```UDP``` |   
-|   139   |   ```SMB``` |   ```UDP``` |
-|   389   |   ```LDAP``` |   ```UDP``` |
+|   a.root-servers.net	   |   ```HTTP``` |   ```TCP``` |  
+|   b.root-servers.net	  |   ```HTTPS``` |   ```TCP``` |  
+|   c.root-servers.net	   |   ```DNS``` |   ```UDP``` |   
+|   d.root-servers.net	   |   ```SMB``` |   ```UDP``` |
+|   e.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   f.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   g.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   h.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   i.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   j.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   k.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   l.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+|   m.root-servers.net	   |   ```LDAP``` |   ```UDP``` |
+
+
+
+
 
 
 source  -> https://www.iana.org/domains/root/servers
