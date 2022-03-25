@@ -54,7 +54,28 @@ IPv4 address 224.0.0.251 or IPv6 address ff02::fb pour dns
 
 ## E-PORT LIE AU GAMING
 
+|   Numero du port |   Nom du port | Protocole | 
+|:-:    |:-:    |:-:   
+|   27015-27030   |   ```STEAM-CSGO-PC``` |   ```TCP``` |  
+|   27036-27037   |   ```STEAM-CSGO-PC``` |   ```TCP``` |  
+|   4380   |   ```STEAM-CSGO-PC``` |   ```UDP``` |  
+|   27036   |   ```STEAM-CSGO-PC``` |   ```UDP``` |  
+|   3478-3480   |   ```STEAM-CSGO-PS3``` |   ```TCP``` | 
+|   5223   |   ```STEAM-CSGO-PS3``` |   ```TCP``` | 
+|   8080   |   ```STEAM-CSGO-PS3``` |   ```TCP``` |
+|   3074   |   ```STEAM-CSGO-PS3``` |   ```UDP``` |
+|   3478-3479   |   ```STEAM-CSGO-PS3``` |   ```UDP``` |
+|   3658   |   ```STEAM-CSGO-PS3``` |   ```UDP``` |
+|   3074   |   ```STEAM-CSGO-XBOX360``` |   ```TCP``` |
+|  88   |   ```STEAM-CSGO-XBOX360``` |   ```TCP``` |
+|  3074   |   ```STEAM-CSGO-XBOX360``` |   ```UDP``` |
 
+
+
+
+
+
+sources : https://www.purevpn.com/port-forwarding/counter-strike-global-offensive
 ## F-TCP
 
 
