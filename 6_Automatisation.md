@@ -18,6 +18,7 @@ LINUX -> https://docs.microsoft.com/fr-fr/powershell/scripting/install/installin
 L'installation sous windows via le wsl 
 
 Explication generale -> https://docs.microsoft.com/fr-fr/windows/wsl/install
+Explication bash linux -> https://www.gnu.org/software/bash/
 
 
 
