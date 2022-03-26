@@ -1,4 +1,5 @@
-La couche osi est un modèle théorique permettant de situé 
+La couche osi est un modèle théorique permettant de repérer certaines actions. 
+A l'heure actuelle il existe 7 couche qui se lise de haute en bas .
 
 ## Application
 ## Presentation
