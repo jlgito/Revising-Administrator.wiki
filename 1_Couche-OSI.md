@@ -1,3 +1,5 @@
+La couche osi est un modèle théorique permettant de situé 
+
 ## Application
 ## Presentation
 ## Session 
