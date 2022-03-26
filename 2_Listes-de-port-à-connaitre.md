@@ -95,6 +95,19 @@ sources : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-d
 
 sources : https://www.jeuxvideo.com/forums/42-19163-46154061-1-0-1-0-les-ports-de-lol.htm
 
+
+
+## F-PORT RESEAU ACTIVE DIRECTORY
+
+
+
+
+
+
+
+
+
+
 ## F-TCP
 
 
