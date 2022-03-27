@@ -37,6 +37,18 @@ Explication bash linux -> https://www.gnu.org/software/bash/
 Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/windows-commands
 
 ## D-PLANIFICATION TACHES (WIINDOWS) 
+Le planificateur est utilisé pour automatiser tout action et script principalement .
+
+
+
+
+
+Je me susi permis de prendre cetteexemple ci car il est interessant de voir que meme la creation de ces taches peu etre fait avec moin de clique 
+mais plutot de la lecture par exeple .
+
+
+
+
 
 ## E-PLANIFICATION TACHES (Linux)
 
