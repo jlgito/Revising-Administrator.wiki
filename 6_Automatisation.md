@@ -37,6 +37,9 @@ Explication bash linux -> https://www.gnu.org/software/bash/
 Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/windows-commands
 
 ## D-PLANIFICATION TACHES (WIINDOWS) 
+
+![image](https://user-images.githubusercontent.com/66388277/160280279-ec3807f1-49fe-473a-8418-58e91ff61106.png)
+
 Le planificateur est utilisé pour automatiser tout action et script principalement .
 syntaxe de base 
 
