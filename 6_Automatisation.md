@@ -34,6 +34,9 @@ Explication bash linux -> https://www.gnu.org/software/bash/
 
 ## C-SHELL WINDOWS
 
+![image](https://user-images.githubusercontent.com/66388277/160280333-a941ff7d-af28-43e3-93ba-c1a911823169.png)
+
+
 Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/windows-commands
 
 ## D-PLANIFICATION TACHES (WIINDOWS) 
