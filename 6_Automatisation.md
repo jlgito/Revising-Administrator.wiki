@@ -38,7 +38,7 @@ Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/admini
 
 ## D-PLANIFICATION TACHES (WIINDOWS) 
 Le planificateur est utilisé pour automatiser tout action et script principalement .
-syntaxe de base : 
+syntaxe de base 
 schtasks change
 schtasks create
 schtasks delete
