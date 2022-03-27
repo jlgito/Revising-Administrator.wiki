@@ -1,4 +1,10 @@
-Essai de la page
+L'automatisation consite à rendre automatique certaiens actions complexe . On retrouve ce cas de figure pour la recolte d'information , l'automatisation de taches reduisant au maximum les 
+
+On notera toutefois que l'automatisation possède principalement comme point faibles les éléments suivants tel que : 
+
+- Changement de la technologies et command let dans les 5 qui arrive .
+- Script non commenté peu faire perdre du temps en production.
+
 
 ## A-POWERSHELL
 
