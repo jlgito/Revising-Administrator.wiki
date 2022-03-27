@@ -50,20 +50,20 @@ Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/admini
 Le planificateur est utilisé pour automatiser tout action et script principalement .
 syntaxe de base 
 
-schtasks change
+schtasks change -> 
 
-schtasks create
+schtasks create ->
 
-schtasks delete
+schtasks delete -> 
 
-schtasks end
+schtasks end -> 
 
-schtasks query
+schtasks query -> 
 
-schtasks run
+schtasks run -> 
 
 
-
+Exemple plus concret avec scénario : 
 
 Je me susi permis de prendre cetteexemple ci car il est interessant de voir que meme la creation de ces taches peu etre fait avec moin de clique 
 mais plutot de la lecture par exeple .
