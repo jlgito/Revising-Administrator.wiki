@@ -38,7 +38,7 @@ Explication bash linux -> https://www.gnu.org/software/bash/
 
 ## C-SHELL WINDOWS
 
-![image](https://user-images.githubusercontent.com/66388277/160280333-a941ff7d-af28-43e3-93ba-c1a911823169.png)
+![image](https://user-images.githubusercontent.com/66388277/160280507-cf88ac98-4782-40a5-8856-0e09b95ed8f3.png)
 
 
 Explication générale -> https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/windows-commands
