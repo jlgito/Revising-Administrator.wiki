@@ -10,6 +10,9 @@ On notera toutefois que l'automatisation possède principalement comme point fai
 
 ## A-POWERSHELL
 
+![image](https://user-images.githubusercontent.com/66388277/160280379-181f5f1f-b982-4627-88f8-87c30e526a0f.png)
+
+
 OS pouvant accueillir Powershell
 
 WINDOWS -> https://docs.microsoft.com/fr-fr/powershell/scripting/install/installing-powershell-on-windows
