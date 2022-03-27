@@ -64,10 +64,15 @@ schtasks run ->
 
 
 Exemple plus concret avec scénario : 
+#Pour planifier l’exécution du programme MonApp toutes les cinq heures, à partir du premier jour du 2002 mars, tapez :
+schtasks /create /sc hourly /mo 5 /sd 03/01/2002 /tn My App /tr c:\apps\myapp.exe
+
+
 
 Je me susi permis de prendre cetteexemple ci car il est interessant de voir que meme la creation de ces taches peu etre fait avec moin de clique 
 mais plutot de la lecture par exeple .
 Source : https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/schtasks
+Source 2 : https://docs.microsoft.com/fr-fr/windows-server/administration/windows-commands/schtasks-create
 
 
 
