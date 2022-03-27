@@ -64,7 +64,10 @@ schtasks run ->
 
 
 Exemple plus concret avec scénario : 
+
 #Pour planifier l’exécution du programme MonApp toutes les cinq heures, à partir du premier jour du 2002 mars, tapez :
+
+
 schtasks /create /sc hourly /mo 5 /sd 03/01/2002 /tn My App /tr c:\apps\myapp.exe
 
 
