@@ -1,9 +1,11 @@
-L'automatisation consite à rendre automatique certaiens actions complexe . On retrouve ce cas de figure pour la recolte d'information , l'automatisation de taches reduisant au maximum les 
+L'automatisation consite à rendre automatique certaiens actions complexe . On retrouve ce cas de figure pour la recolte d'information , l'automatisation de taches reduisant au maximum les erreur humaineect...  L'automatisation est souvent associé à la planification des taches avec des outils tel que cron sous liux ou ple planificateur de tache .
 
 On notera toutefois que l'automatisation possède principalement comme point faibles les éléments suivants tel que : 
 
 - Changement de la technologies et command let dans les 5 qui arrive .
 - Script non commenté peu faire perdre du temps en production.
+
+'A creuser , il est recommandé de e renseigner sur l'utilisation de workflow egalement puisque les deux termes y sont souvent associé)
 
 
 ## A-POWERSHELL
