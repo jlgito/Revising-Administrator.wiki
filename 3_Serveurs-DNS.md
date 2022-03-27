@@ -15,6 +15,17 @@ Dans le scneario 2 : attention , le serveur dns uniquement est redirigé vers un
 
 A contrario, Le reverse dns va tradurie les ip en nom d'hote mais aura les mems problématique en terme de resolution . Il est donc inutile de reprendre les deux scneario ctité 
 
+ATTENTION ,des eenregistrements PTR minum seront requis afin que cela fonctionne bien , d'ou l'importance de l'exemple que j'ai pris .
+
+Ex: IPv4 : 11.80.92.81.in-addr.arpa. IN PTR capp.perf1.com.
+
+sources : https://blog.nameshield.com/fr/2020/06/18/importance-du-dns-inverse-reverse-dns/
+
+
+
+
+
+
 
 ## B-SERVEURS RACINES
 |   HOSTNAME |   IP ADDRESSES | OPERATOR | 
