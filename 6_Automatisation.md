@@ -25,6 +25,7 @@ LINUX -> https://docs.microsoft.com/fr-fr/powershell/scripting/install/installin
 
 
 ## B-SHELL LINUX
+![image](https://user-images.githubusercontent.com/66388277/160280479-ef727b7a-a164-4772-a3bf-bf8e0943ba43.png)
 
 L'installation sous windows via le wsl 
 
