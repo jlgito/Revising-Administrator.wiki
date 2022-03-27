@@ -1,7 +1,19 @@
 ## A-PRINCIPE SERVEUR DNS
 
+Le dns est unservice réseau qui permet de traduire des nom d'hote en addresse ip . On peu retrouver l'utilisation du dns dans deux scénario en gernerale .
+
+Dans le scenario 1 : 'utilisateur à besoin de communiquer avec un site n'etant pas hebergé dans son réseau. 
+Celan 'est pas un souci car notre utilisateur dispoe d'une box internet founi par son FAI qui sert à la fois de passerelle et dns.
+Bien sur la box sera configuré pour interrogé un autre serveur dns qui dispose de redirecteur et d'autres enregistreent en interne 
+qui lui permette de bien faire fonctionner leurs applications chez les clients.
 
 
+Dans le scneario 2 : attention , le serveur dns uniquement est redirigé vers un windows serveur ou bind modifié par l'equipe informatique. Lorsqu'une requete sera faite , cela ira d'abord vers le serveur dns de l'entreprise qui verra qu'il ne peu traiter la requete et qu'en plus de cela , la requete n'a jamais été faite avant. De ce faite , les administrateurs ont pensé à tous maissurtout mettre en place des redirecteurs vers google ( 8.8.8.8) ou bien cloudflare (9.9.9.9) ses deux addresses sont rattaché à des serveurs dns publiques bien connu par tous.
+
+
+## A-PRINCIPE REVERSE DNS
+
+A contrario, Le reverse dns va tradurie les ip en nom d'hote mais aura les mems problématique en terme de resolution . Il est donc inutile de reprendre les deux scneario ctité 
 
 
 ## B-SERVEURS RACINES
