@@ -1,5 +1,5 @@
 
-INTRDODUCTION
+## INTRDODUCTION
 
 
 Le mooc de la CNIL permet de savoir e que tou à chacun devrait connaître dans le numerique . 
@@ -39,7 +39,7 @@ Charlie Miller et Chris Valasek ont passé trois ans à mettre au point leur pro
 
 
 
-Une diversité d’equipement et de technologies 
+## Une diversité d’equipement et de technologies 
 
 
 
@@ -137,6 +137,19 @@ Donné personnelles correspodnant a toute information relative à une personne p
 Moyen d’identififcation il existent de nombreux : nom , prenom , addresse (phyisque  et eletronique).
 
 
+ORGANISMES 
+
+Au niveau mondiale , les tructures fondamentales d’internet sont sous le controel de l’Icann « Internet coprporation for assigned names and numbers » 
+Il s’agit d’un organisem car il s’agit d’un sociéé à but non lucratf, sousmise au droit californien.
+« Le pouvoir de l’icann est dfondamenta pusique l’organisation peut suspendre ldes noms de domaiens entier comme l’avait fait pour le .iq irakien ou pour le domaien afghan .
+
+Source : https://fr.wikipedia.org/wiki/Gouvernance_d%27Internet
+
+
+
+
+
+
 
 CNIL , 
 
@@ -187,15 +200,32 @@ Cette peine peut s’alourdir à 3 ans d’emprisonnement pour les personnes f
 
 RGPD – Reglement egenerale sur la protection des donéns , Le reglement europeen sur la protection des donés personnelles eest paru au jorunal officel de l’union europeen  le 4 mai 2016.
 
+Elle aura 3 objectifs en particuliers comme 
+
+Renforcer les droits des personnes, notamment par la création d’un droit à la portabilité des données personnelles et de dispositions propres aux personnes mineures. 
+
+Responsabiliser les acteurs traitant des données
+(responsables de traitement et sous-traitants). 
+
+Crédibiliser la régulation grâce à une coopération renforcée entre les autorités de protection des données, qui pourront notamment adopter des décisions communes lorsque les traitements de données seront transnationaux, et renforcer les sanctions. 
+
+Source : https://www.cnil.fr/fr/comprendre-le-rgpd
 
 
 
+USA PATRIOT Act  ( acronyme atradusible en franais par la loi pour unir et renformer l’amerique en fournissant les outils appropré pour deceler et contrer le terroriseme) Cetre loi à été voté par le congrès des etats unis et signé par George W.Bush le 26 octobre 2001.
+L’un des axe prncipe est d’affacer la distincition juridique entre les enquetes effectué par lesservices de renseignement exterieur et les agences fédrale respeonable des enqueets criminelles (FBI) dès lros qu’elles impliquent des terroriste etrangers .  
 
 
+« ACT Progress »Cela autorise les services de sécurité à acceder aux donées informatiques detenues par les particuliers etl es entreoruses sans autoriaation préalable et snas infromer les utilsiateurs .
+Cette loi , conséquence directe des attentats du 11 septembre 2001 renforce enormemeennl s povuoirs des differentes agences gouvernementales des etats unsi .
+
+En France, ce contrôle est possible uniquement sur instruction judiciaire.
 
 
+Meme si que la cnil dit qu’un site hebergé en france est plus digne de confiance car de nombreuses lois garantissement la protection de nso donén cela n’est pas toujours possible bien evidememnt .
 
-
+Bien sur je ne remetpas en doute que des donné hebergé à l’entranger presente un gros risque .
 
 
 
@@ -212,6 +242,44 @@ Assurer la confince des utilsiateurs
 protegrr dela fraude informatique
 
 
+UN MONDE A HAUT RISQUE 
+
+CYBEERATTQUE  atteinte a des systemes informatique réaliser dans un but malveillant .
+Pertes principes ! Juridique , informtique , reputation et financier 
+Cible : nimporte quel equipement réseau aussibien seul ou en groupe . (entreprises et particuliers ) 
+Conséquence : Cybercriminalité , Atteinte à l’image , espionnage ou voir meme sabotage .
+Imapct :  perte de disponiblité ; degradation de l’image publique ; permetes financière .
 
 
 
+CYBERCRIMINALITE ET ATTEINTE A L’IMAGE sont souvent relayé par les réseaux sociaux et sont peu sophistiqué mais efficace . 
+
+Les attaques de sdestablisation
+Exfiltration de donné 
+
+Ddéfiguration 
+
+Défacement 
+
+Il est parfois necessaire de vori que quelques anné après , une organisation e rende compte qu’uen cyberattaque à eu lieu .
+
+
+
+
+
+
+Resneignement → ifnromation d’enteprises , cartographie , 
+
+Botnet , groupe d’ordinateur infecté et se poste fera des attaquzs en masse vers des cibles fixes .
+Mails , un email peut etre un vecteur d’attaque .
+
+
+Deux attaquants 
+
+Des groupes organisés tel que le réseau Anonymous  ou bien des hackers .
+
+
+
+Pensez vous que les attaques de phishing , c’est à dre les attaues utilisant des mails piégé sont dtoujours ciblés 
+
+Je dirasi que non , cela peu etre automatisé sans distinction de cible precise mais aproximation des informatiosn .
