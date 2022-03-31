@@ -12,3 +12,6 @@
 ![image](https://user-images.githubusercontent.com/66388277/160963324-5e3bc1f1-7ef7-4854-887d-1c5b27000b27.png)
 
 
+
+Voir ce depot situé ici pour avoir quelques lignes de code : https://github.com/jlgito/Revising-Administrator/blob/main/Bash/MNTDISK/montagedisk.sh
+
