@@ -5,7 +5,7 @@
 
 # LES DIFFERENTS TYPES DE FLAGS OU INDICATEURS
 
-- [ACK]acknowledgement
+- [ACK]Acknowledgement
 - [SYN]Synchronisation
 - [RST]Reset
 - [FIN]FIN
@@ -15,8 +15,13 @@
 - [ECE]ECN-Echo
 
 
-# EXEMPLE COMMUNICATION TCP
+## EXEMPLE DIFFERENCE COMMUNICATION TCP AND UDP
 
+![](https://info-savvy.com/wp-content/uploads/2020/06/Introduction-to-TCP-and-UDP-infosavvy-1.png)
+
+
+# EXEMPLE COMMUNICATION TCP
+![](https://www.ionos.fr/digitalguide/fileadmin/DigitalGuide/Schaubilder/FR-tcp-handshake.png)
 
 # EXEMPLE COMMUNICATION UDP
 
