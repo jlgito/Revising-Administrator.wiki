@@ -16,6 +16,7 @@ C'est un paquet téléchargeable sur une distribution linux qui permet de détec
 conseils afin de renforcer son système informatique.
 
 ## PINGCASTTLE
+C'est un outil permettant de faire des requetes recueillant l plus d'information possible sur un active directory . Après utilisation, un rapport pouvant etre consulté est généré. ATTENTION , c'est un shadow it qui n'est pas facile à bloquer sans gpo ou modification spécifique du poste .
 
 ## IDS
 
