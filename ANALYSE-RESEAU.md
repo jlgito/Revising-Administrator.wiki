@@ -1,12 +1,16 @@
 # PRINCIPE DE COMMUNICATION
 
 
-# LES DIFFERENTS TYPES DE DRAPEAUX
+# LES DIFFERENTS TYPES DE FLAGS OU INDICATEURS
 
-[ACK]
-[SYN]
-[RST]
-[FIN]
+- [ACK]acknowledgement
+- [SYN]Synchronisation
+- [RST]Reset
+- [FIN]FIN
+- [PSH]push
+- [URG]Urgence
+- [CWR]Congestion  Windows Reduced
+- [ECE]ECN-Echo
 
 
 # EXEMPLE COMMUNICATION TCP
