@@ -5,6 +5,8 @@
 
 ![image](https://user-images.githubusercontent.com/66388277/160963287-495e2830-e5b1-401a-bf1d-eab881e04fa7.png)
 
+L'ajout d'un volume EBS est possible dès la creation d'une instance EC2 . 
+
 ## MONTAGE DU VOLUME EBS 
 
 ![image](https://user-images.githubusercontent.com/66388277/160963301-c7818272-eedf-4168-8522-eb8af72c2c62.png)
