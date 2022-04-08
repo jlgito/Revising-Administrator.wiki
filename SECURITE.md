@@ -12,6 +12,8 @@
 ## PACKETFENCE
 
 ## OPENGREENVAS
+C'est un paquet téléchargeable sur une distribution linux qui permet de détecter des failles sur un LAN . L'outil apporte également des 
+conseils afin de renforcer son système informatique.
 
 ## PINGCASTTLE
 
