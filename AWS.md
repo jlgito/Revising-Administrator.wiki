@@ -40,3 +40,4 @@ C'est à nous de le faire avec quelques lignes de commandes linux . Dans notre c
 
 Voir ce depot situé ici pour avoir quelques lignes de code : https://github.com/jlgito/Revising-Administrator/blob/main/Bash/MNTDISK/montagedisk.sh
 
+
