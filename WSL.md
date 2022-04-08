@@ -1,0 +1,14 @@
+# BASE WSL
+
+## DIFFERENCE WSL 1 et WSL 2
+
+
+### UBUNTU
+
+
+### DEBIAN
+
+
+### ALPINE
+
+### OPENSUSE
