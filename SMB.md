@@ -4,6 +4,9 @@ Le smb veut dire server message bloc est un protocoel  qui permet de partager de
 # SMB WINDOWS GUI
 ![image](https://user-images.githubusercontent.com/66388277/162626678-b38e6153-0bca-4799-852a-901aa9d2edcd.png)
 
+Voici un exempel de connection au partage smpbd'un poste distant . Cela est accessible via l'explorateur de fichier en fesant un clic dorit sur l'
+icone se pc par exemple.
+
 
 # SMB WINDOWS CLI(CMD)
 
