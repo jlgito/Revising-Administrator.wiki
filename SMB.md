@@ -13,7 +13,7 @@ Le smb veut dire server message bloc est un protocoel  qui permet de partager de
 # PORTS RESEAUX
 
 
->> Les port réseau necesaire sont les suivants : 
+Les port réseau necesaire sont les suivants : 
 
 
 |   139   |   ```SMB``` |   ```UDP``` |
