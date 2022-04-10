@@ -12,6 +12,10 @@ icone se pc par exemple.
 
 Le cmd de windows permet de joindre un serveur smlb distant via les commandes suivantes  
 
+
+
+## Conenction au partage smb
+
 >> rem voila comment je peu monter un partage smb 
 
 >> net use Y: \\ipoufqdncomplet\partage /permanente
@@ -38,6 +42,8 @@ Les port réseau necesaire sont les suivants :
 
 
 # SMB LINUX GUI
+
+
 
 
 # SMB LINUX CLI
