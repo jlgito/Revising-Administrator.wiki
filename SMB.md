@@ -64,7 +64,7 @@ Les port réseau necesaire sont les suivants :
 ## Connection à faire sur en ligne de commande manuellement
 > sudo mount -t cifs //MACHINEDISTANTE/Multimedia /media/MédiasPartagés -o  guest,rw,nosetuids,sec=ntlmv2
 
-## Mise en place d'un accès permentante 
+## Mise en place d'un accès permanent 
 Modification à faire sur le fichier /etc/fstab . Accès au partage smb de manière pernente en utilisant un ficheir 
 
 Sur le fichier credential.txt
