@@ -1,6 +1,6 @@
 # PLAN
 
-# Fonctionnement
+# FONCTIONNEMENT
 
 Le smb veut dire server message bloc est un protocoel  qui permet de partager des fichiers et dossiers.
 
