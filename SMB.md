@@ -10,13 +10,16 @@ icone se pc par exemple.
 
 # SMB WINDOWS CLI(CMD)
 
-Le cmd de windows permet de joindre un serveur smlb distant via les commandes suviantes 
+Le cmd de windows permet de joindre un serveur smlb distant via les commandes suivantes  
 
 >> rem voila comment je peu monter un partage smb 
 
 >> net use Y: \\ipoufqdncomplet\partage /permanente
 
 >> net use Y: /delete 
+
+En egenerale , se sont les types de commandes utilsi&é dans la plupart des infrastructure par rapport a leurs qequivalent sur powershell 
+pour le moement.
 
 sources : 
 
