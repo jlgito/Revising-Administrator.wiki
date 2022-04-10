@@ -10,7 +10,7 @@ Le smb veut dire server message bloc est un protocoel  qui permet de partager de
 
 # SMB WINDOWS CLI(POWERSHELL)
 
-# PORTS RESEAUX
+# PORTS RESEAUX SMB WINDOWS
 
 
 Les port réseau necesaire sont les suivants : 
