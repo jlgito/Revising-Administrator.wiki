@@ -12,7 +12,7 @@ icone se pc par exemple.
 
 Le cmd de windows permet de joindre un serveur smlb distant via les commandes suviantes 
 
->> rem voila comment je peu monter un partage smb \
+>> rem voila comment je peu monter un partage smb 
 
 >> net use Y: \\ipoufqdncomplet\partage /permanente
 
