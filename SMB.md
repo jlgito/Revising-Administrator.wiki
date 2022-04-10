@@ -68,7 +68,9 @@ Les port réseau necesaire sont les suivants :
 Modification à faire sur le fichier /etc/fstab . Accès au partage smb de manière pernente en utilisant un ficheir 
 
 Sur le fichier credential.txt
+
 username=comptedepartage
+
 password=iiii
 
 sur le fichier /etc/fstab
