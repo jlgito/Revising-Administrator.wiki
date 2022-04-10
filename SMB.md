@@ -55,6 +55,7 @@ Les port réseau necesaire sont les suivants :
 
 # SMB LINUX GUI
 
+> sudo mount -t cifs //MACHINEDISTANTE/Multimedia /media/MédiasPartagés -o  guest,rw,nosetuids,sec=ntlmv2
 
 
 
