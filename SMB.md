@@ -32,11 +32,11 @@ sources :
 
 ## Creation,Connection du SMB d'un partage smb
 
-> #
-> New-Item -ItemType Directory -Path "C:\Partage"
-> #Creer le partage 
-> New-SmbShare -Name Partage$ -Path "C:\Partage\" -FullAccess "Administrateurs" -ReadAccess "Utilisateurs"
-> #Copnenction au partage smb
+#
+New-Item -ItemType Directory -Path "C:\Partage"
+#Creer le partage 
+New-SmbShare -Name Partage$ -Path "C:\Partage\" -FullAccess "Administrateurs" -ReadAccess "Utilisateurs"
+#Copnenction au partage smb
 New-PSDrive -Name P -Root \\ipoufqdncomplet\Partage -PSProvider FileSystem -Persist -Credential Administrateur@doamine.local
 
 
