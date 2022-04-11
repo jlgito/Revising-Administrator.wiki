@@ -1,9 +1,6 @@
+`Voici un code en C :`
 
-
-
-
-'salut'
- int main()
+    int main()
     {
         printf("Hello world!\n");
         return 0;
