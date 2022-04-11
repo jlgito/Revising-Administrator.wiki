@@ -2,34 +2,35 @@
 
 ## Configuration de base FORTIGATEVM (2022)
 ![](https://gfx.senetic.com/i/gallery/36933999_9171377030.jpg)
+Etape 1 se connecter avec le compte admin sans mot de passe  
+Etape 2 changer la langue du fortigate comme ceci :  
+Config system global  
+Set languauge french  
+End  
+Etape 3 changer le mot de passe du compte admin :   
+Config system admin  
+	Edit admin  
+		Set password « je tape mon pot de passe sans guillemet »  
+	End  
+Exit  
+Etape 4 Changement de la langue du clavier indisponible pour le moment ..sz  
 
 
-Etape 1 se connecter avec le compte admin sans mot de passe 
-Etape 2 changer la langue du fortigate comme ceci : 
-Config system global 
-Set languauge french
-End
-Etape 3 changer le mot de passe du compte admin : 
-Config system admin
-	Edit admin
-		Set password « je tape mon pot de passe sans guillemet »
-	End
-Exit
-Etape 4 Changement de la langue du clavier indisponible pour le moment ..sz
+Etape 5 Changer la configuration réseau  
+Exécuter la commande config system interface  
+Edit port1  
+Set mode static  
+Set ip 192.168.56.250 255.255.255.0  
+Set allowaccess https ssh ping config system  
 
-Etape 5 Changer la configuration réseau 
-    • Exécuter la commande config system interface 
-    • Edit port1
-    • Set mode static
-    • Set ip 192.168.56.250 255.255.255.0
-    • Set allowaccess https ssh ping config system 
-Etape 6 changer les paramatres de la route par default ( peu varier en fonction des versions ) 
-config router static
-edit 1
-set device port1
-set gateway <class_ip>
-next
-end
+
+Etape 6 changer les paramatres de la route par default ( peu varier en fonction des versions )  
+config router static  
+edit 1  
+set device port1  
+set gateway <class_ip>  
+next  
+end  
 
 
 Etapes 7 Changer le serveur dns par default. 
