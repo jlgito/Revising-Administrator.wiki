@@ -1,4 +1,4 @@
-# AFFICHAGE EN LANGUAGE C
+# AFFICHAGE TEXTE EN LANGUAGE C
 `Voici un code en C :`
 
     int main()
