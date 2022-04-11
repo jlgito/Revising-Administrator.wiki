@@ -86,7 +86,7 @@ Fortinet Knowledge Base
 
 ## BARRACUDA FIREWALL
 
-
+#####Un code entier
 
 
 
@@ -96,3 +96,15 @@ Fortinet Knowledge Base
 
 
 ## ARUBA SWITCH
+
+
+
+
+   
+
+
+
+
+
+
+
