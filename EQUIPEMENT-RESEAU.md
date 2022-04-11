@@ -1,7 +1,7 @@
 # FORTIGATE 
 
-## Configuration de base fortivm
-
+## Configuration de base FORTIGATEVM (2022)
+![](https://gfx.senetic.com/i/gallery/36933999_9171377030.jpg)
 
 
 Etape 1 se connecter avec le compte admin sans mot de passe 
@@ -72,28 +72,7 @@ config system interface
     next
 end
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fortinet Knowledge Base
+
+
+## Switch NETGEAR
