@@ -84,3 +84,14 @@ Fortinet Knowledge Base
 
 
 ## BARRACUDA FIREWALL
+
+
+
+
+
+## ARUBA AP
+
+
+
+
+## ARUBA SWITCH
