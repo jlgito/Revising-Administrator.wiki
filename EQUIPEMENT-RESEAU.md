@@ -78,3 +78,9 @@ Fortinet Knowledge Base
 ## Switch NETGEAR
 
 ![](https://cdn-reichelt.de/bilder/web/artikel_ws/E910/NETGEAR_GS724TP_01.jpg)
+
+
+
+
+
+## Barracuda Firewall
