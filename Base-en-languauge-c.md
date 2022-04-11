@@ -1,4 +1,4 @@
-# Exemple d'Hello Wolrd
+# AFFICHAGE EN LANGUAGE C
 `Voici un code en C :`
 
     int main()
