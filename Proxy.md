@@ -1,5 +1,9 @@
 # Note sur les proxy 
 
+
+
+Un proxy en francais aussi appelé serveur mandataire est connu principamlment pour filtrer des requetes.
+
 ## PROXY SUR OPNSENSE
 
 ** Au préalable je conseil de creer un 
