@@ -7,6 +7,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   443  |   ```HTTPS``` |   ```TCP``` |  
 |   53   |   ```DNS``` |   ```UDP``` |   
 |   139   |   ```SMB``` |   ```UDP``` |
+|   3389   |   ```Bureau à  distance``` |   ```UDP``` |
 |   389   |   ```LDAP``` |   ```UDP``` |
 |   445   |   ```SMB``` |   ```UDP``` |
 |   88   |   ```Authentification Kerberos``` |   ```UDP``` |
