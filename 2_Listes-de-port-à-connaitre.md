@@ -28,7 +28,6 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   995   |   ```---``` |   ```TCP``` |
 |   143   |   ```---``` |   ```TCP``` |
 |   993   |   ```---``` |   ```TCP``` |
-|   2525   |   ```SMTP``` |   ```TCP``` |
 |   465   |   ```Authentification SMTP over SSL Port``` |   ```TCP``` |
 |   587   |   ```Email Message Submission``` |   ```TCP``` |
 |   25   |   ```SMTP``` |   ```TCP``` |
