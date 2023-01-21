@@ -31,7 +31,7 @@ Voici les ports à connaitre pour pouvoir executer certains scripts lié au fire
 |   2525   |   ```SMTP``` |   ```TCP``` |
 |   465   |   ```Authentification SMTP over SSL Port``` |   ```TCP``` |
 |   587   |   ```Email Message Submission``` |   ```TCP``` |
-|   25   |   ```SMTP/TLS``` |   ```TCP``` |
+|   25   |   ```SMTP``` |   ```TCP``` |
 
 
 *239.255.255.250 pour ssdp*
